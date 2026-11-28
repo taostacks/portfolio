@@ -1,7 +1,7 @@
 import './portfolio.css'
 
 
-import IMG2 from "/optimized-images/TechCare_Dashboard"
+import IMG2 from "/optimized-images/TechCare_Dashboard.webp"
 import IMG3 from "/optimized-images/2-prod.webp"
 import IMG4 from "/optimized-images/3-prod.webp"
 import IMG6 from "/optimized-images/7-prod.webp"
@@ -101,82 +101,6 @@ const Portfolio = () => {
     </section>
   )
 }
-// const Portfolio = () => {
-//   return (
-// 	<section id="portfolio">
-//     <h5>My Recent Work</h5>
-//     <h2>Portfolio</h2>
 
-//     <div className="container portfolio__container">
-//       <article className="portfolio__item">
-//         <div className="portfolio__item-image">
-//           <img src={IMG1} alt="prod-1" />
-//         </div>
-//         <h3>This is a portfolio item title</h3>
-//         <div className="portfolio__item-cta">
-//           <a href="#github" target="_blank" className="btn">GitHub</a>
-//           <a href="livelink" target="_blank" className="btn btn-primary">Live Demo</a>
-//         </div>
-
-//       </article>
-//       <article className="portfolio__item">
-//         <div className="portfolio__item-image">
-//           <img src={IMG2} alt="prod-1" />
-//         </div>
-//         <h3>This is a portfolio item title</h3>
-//         <div className="portfolio__item-cta">
-//           <a href="#github" target="_blank" className="btn">GitHub</a>
-//           <a href="livelink" target="_blank" className="btn btn-primary">Live Demo</a>
-//         </div>
-
-//       </article>
-//       <article className="portfolio__item">
-//         <div className="portfolio__item-image">
-//           <img src={IMG5} alt="prod-1" />
-//         </div>
-//         <h3>This is a portfolio item title</h3>
-//         <div className="portfolio__item-cta">
-//           <a href="#github" target="_blank" className="btn">GitHub</a>
-//           <a href="livelink" target="_blank" className="btn btn-primary">Live Demo</a>
-//         </div>
-
-//       </article>
-//       <article className="portfolio__item">
-//         <div className="portfolio__item-image">
-//           <img src={IMG3} alt="prod-1" />
-//         </div>
-//         <h3>This is a portfolio item title</h3>
-//         <div className="portfolio__item-cta">
-//           <a href="#github" target="_blank" className="btn">GitHub</a>
-//           <a href="livelink" target="_blank" className="btn btn-primary">Live Demo</a>
-//         </div>
-
-//       </article>
-//       <article className="portfolio__item">
-//         <div className="portfolio__item-image">
-//           <img src={IMG4} alt="prod-1" />
-//         </div>
-//         <h3>This is a portfolio item title</h3>
-//         <div className="portfolio__item-cta">
-//           <a href="#github" target="_blank" className="btn">GitHub</a>
-//           <a href="livelink" target="_blank" className="btn btn-primary">Live Demo</a>
-//         </div>
-
-//       </article>
-//       <article className="portfolio__item">
-//         <div className="portfolio__item-image">
-//           <img src={IMG6} alt="prod-1" />
-//         </div>
-//         <h3>This is a portfolio item title</h3>
-//         <div className="portfolio__item-cta">
-//           <a href="#github" target="_blank" className="btn">GitHub</a>
-//           <a href="livelink" target="_blank" className="btn btn-primary">Live Demo</a>
-//         </div>
-
-//       </article>
-//     </div>
-//   </section>
-//   )
-// }
 
 export default Portfolio
