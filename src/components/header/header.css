@@ -1,0 +1,156 @@
+  header {
+  	position: relative;
+  	min-height: 100vh;
+  	background: #080d1a;
+  	/* height: 100vh; */
+  	padding-top: 7rem;
+  	overflow: hidden;
+  }
+
+  #portfolio-particles {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+  .header__container {
+  	text-align: center;
+  	height: 100%;
+  	position: relative;
+	 z-index: 1;
+  }
+
+  /* ************* CTA *********/
+
+  .cta {
+  	margin-top: 2.5rem;
+  	display: flex;
+  	gap: 1rem;
+  	justify-content: center;
+  }
+
+
+  /* ************* SOCIALS *********/
+
+  .header__socials {
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 0.8rem;
+  	position: absolute;
+	top: 0;
+  	right: 0;
+  	bottom: 3rem;
+  	font-size: 1.5rem;
+  }
+
+  .header__socials::after {
+  	content: "";
+  	width: 1px;
+  	height: 1rem;
+  	background-color: var(--primary-text);
+
+  }
+
+
+  /* ************* Display PICTURE *********/
+
+  .me {
+  	background-color: var(--primary-text);
+  	width: 22rem;
+  	height: 22rem;
+  	position: absolute;
+  	left: calc(50% - 11rem);
+  	border-radius: 50%;
+  	margin-top: 4rem;
+  }
+
+  .me>img {
+  	padding: 1rem 0 1rem 0;
+  	border-radius: 50%;
+	width: 22rem;
+  	height: 24rem;
+  }
+
+  /* ************* SCROLL DOWN *********/
+  .scroll__down {
+  	position: absolute;
+  	left: -2.3rem;
+  	bottom: 5rem;
+  	transform: rotate(90deg);
+  	font-weight: 400;
+  	font-size: 1rem;
+  	background: var(--secondary-bg);
+  	padding: 0 0.8rem;
+  	border-radius: 2rem;
+  }
+
+
+
+
+
+
+
+  /* ******** MEDIA QUERIES (MEDIUM DEVICES)   ******** */
+
+  @media screen and (max-width: 1024px) {
+  	header {
+  		height: 110vh;
+  		padding-top: 5rem;
+  	}
+.header__container  h1{
+		font-size: 2rem;
+	}
+
+  }
+
+
+  /* ******** MEDIA QUERIES (SMALL DEVICES)   ******** */
+
+  @media screen and (max-width: 600px) {
+  	header {
+  		padding-top: 4rem;
+  		background-image: none;
+  	}
+
+	
+
+  	.header__socials,
+  	.scroll__down {
+  		display: none;
+  	}
+
+
+  	.me {
+  		width: 18rem;
+  		height: 18rem;
+  		left: calc(50% - 9rem);
+  		margin-top: 3rem;
+  	}
+  	.me img {
+  		width: 18rem;
+  		height: 20rem;
+  	}
+
+
+  }
+
+  @media screen and (max-width: 425px) {
+	.header__container  h1{
+		font-size: 1.6rem;
+	}
+
+		.me {
+  		width: 14rem;
+  		height: 14rem;
+  		left: calc(50% - 7rem);
+  		margin-top: 3rem;
+  	}
+  	.me img {
+  		width: 14rem;
+  		height: 16rem;
+  	}
+
+  }
