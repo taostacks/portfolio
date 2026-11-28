@@ -1,6 +1,7 @@
 import './portfolio.css'
 
 
+import IMG2 from "/optimized-images/TechCare_Dashboard"
 import IMG3 from "/optimized-images/2-prod.webp"
 import IMG4 from "/optimized-images/3-prod.webp"
 import IMG6 from "/optimized-images/7-prod.webp"
@@ -61,6 +62,13 @@ const data = [
     title: "Makemation",
     github: "#",
     demo: "https://makemation.com/"
+  },
+  {
+    id: 8,
+    image: IMG2,
+    title: "TechCare Dashboard",
+    github: "https://github.com/taostacks/TechCareDashboard",
+    demo: "https://taostacks.github.io/TechCareDashboard/"
   },
 ]
 
