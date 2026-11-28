@@ -42,10 +42,6 @@ body {
 	background: var(--primary-bg);
 	color: var(--color-white);
 	line-height: 1.7;
-	/* background-image: url(./assets/images/network.gif); */
-	/* background-size: cover; */
-	/* background-repeat: no-repeat; */
-	/* background-position: center; */
 }
 
 

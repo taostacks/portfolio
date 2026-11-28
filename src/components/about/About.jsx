@@ -3,7 +3,7 @@ import './about.css'
 import { FaAward } from 'react-icons/fa'
 import { FaUsers } from 'react-icons/fa'
 import { PiFoldersFill } from 'react-icons/pi'
-import MY from '../../assets/images/Taofeeq_Abidemi_Ogunsanya.webp';
+import MY from '/optimized-images/Taofeeq_Abidemi_Ogunsanya.webp';
 
 
 const About = () => {

@@ -1,81 +1,62 @@
 import './portfolio.css'
 
-// import IMG1 from "../../assets/images/0-prod.png"
-// import IMG2 from "../../assets/images/8-prod.png"
-// import IMG5 from "../../assets/images/4-prod.png"
-import IMG3 from "../../assets/images/2-prod.png"
-import IMG4 from "../../assets/images/3-prod.png"
-import IMG6 from "../../assets/images/7-prod.png"
-import IMG7 from "../../assets/images/eventsintel_dashboard.PNG"
-import IMG8 from "../../assets/images/investlagos_home.PNG"
-import IMG9 from "../../assets/images/ai4elections_home.PNG"
-import IMG0 from "../../assets/images/makemation_home.PNG"
+
+import IMG3 from "/optimized-images/2-prod.webp"
+import IMG4 from "/optimized-images/3-prod.webp"
+import IMG6 from "/optimized-images/7-prod.webp"
+import IMG7 from "/optimized-images/eventsintel_dashboard.webp"
+import IMG8 from "/optimized-images/investlagos_home.webp"
+import IMG9 from "/optimized-images/ai4elections_home.webp"
+import IMG0 from "/optimized-images/makemation_home.webp"
 
 
 
 const data = [
-  // {
-  //   id: 1,
-  //   image: IMG1,
-  //   title: "Oba Farmz Price Flier Design",
-  //   demo: "live-link"
-  // },
-  // {
-  //   id: 2,
-  //   image: IMG2,
-  //   title: "Dreams Clues Product Flier Design",
-  //   demo: "live-link"
-  // },
-  // {
-  //   id: 3,
-  //   image: IMG5,
-  //   title: "Ishanbi Currency Exchange Greeting Flier",
-  //   demo: "live-link"
-  // },
+
   {
-    id: 4,
+    id: 1,
     image: IMG3,
     title: "Sevenskies Exam registeration Portal",
     github: "https://github.com/tsucess/examwebsite",
     demo: "https://sevenskiesportal.edu.my/examcenter/"
   },
   {
-    id: 5,
+    id: 2,
     image: IMG4,
     title: "Edubbey Online Learning System",
     github: "https://github.com/tsucess/courses-edubbey.com",
     demo: "https://courses.edubbey.com/"
   },
   {
-    id: 6,
+    id: 3,
     image: IMG6,
     title: "Wizick Document Automation Software",
     github: "https://github.com/tsucess/wizick",
     demo: "https://tsucess.github.io/wizick/"
   },
   {
-    id: 7,
+    id: 4,
     image: IMG7,
     title: "Events Intelligence Dashboard",
     github: "#",
     demo: "https://eventsintel.com/"
   },
   {
-    id: 8,
+    id: 5,
     image: IMG8,
     title: "Invest Lagos 2.0",
     github: "#",
     demo: "https://investlagos.org/"
   },
   {
-    id: 9,
+    id: 6,
     image: IMG9,
     title: "National AI4Elections Hackathon",
     github: "#",
     demo: "http://ai4elections.risenetworks.org/"
   },
   {
-    id: 10,
+    id: 7,
     image: IMG0,
     title: "Makemation",
     github: "#",

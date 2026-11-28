@@ -1,6 +1,6 @@
 import './header.css'
 import CTA from './CTA'
-import ME from '../../assets/images/TAOSTACK.png'
+import ME from '/optimized-images/TAOSTACK.webp'
 import HeaderSocials from './HeaderSocials'
 import ParticlesBackground from '../ParticlesBackground'
 

@@ -1,10 +1,10 @@
 import './testimonial.css'
 
 
-import AVA1 from "../../assets/images/dreamsclues.jpeg"
-import AVA2 from "../../assets/images/wizick.jpeg"
-import AVA3 from "../../assets/images/sevenskies.jpeg"
-import AVA4 from "../../assets/images/edubbey-icon.png"
+import AVA1 from "/optimized-images/dreamsclues.webp"
+import AVA2 from "/optimized-images/wizick.webp"
+import AVA3 from "/optimized-images/sevenskies.webp"
+import AVA4 from "/optimized-images/edubbey-icon.webp"
 
 
 // core version + pagination modules:
@@ -93,7 +93,6 @@ const Testimonial = () => {
         // navigation
         pagination={{ clickable: true }}
         onSwiper={(swiper) => console.log(swiper)}
-        onSlideChange={() => console.log('slide change')}
       >
         {
           data.map(({ id, image, name, review }) => {
